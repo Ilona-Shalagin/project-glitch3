@@ -1,0 +1,57 @@
+#picture{
+    position:fixed;
+    min-width: 100%;
+    min-height: 100%;
+    top:0;
+    right: 0;
+    z-index: -10;
+}
+#playroom{
+    display: flex;
+    justify-content: center;
+}
+#input{
+    margin-top: 100px;
+    background-color: #FEF9EF;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid black;
+    font-size: 15px;
+}
+#btn{
+    margin: 50px;
+    border-radius: 50px;
+    padding:30px;
+    background-color:#FEE440;
+    border: none;
+    font-size: 30px;
+    font-family: 'Roboto', sans-serif;
+}
+#text{
+    display: flex;
+    justify-content: center;
+
+}
+#par{
+    font-size: 30px;
+    background-color: #FF865E;
+    font-family: 'Roboto', sans-serif;
+    padding: 5px;
+    border-radius: 15px;
+    margin: 2px;
+    margin-top: 10px;
+}  
+
+@media all and (max-width: 800px) {
+    #par{
+        font-size: 15px;
+    }
+    #input{
+        padding: 10px;
+        font-size: 15px;
+    }
+    #btn{
+        padding: 10px;
+        font-size: 15px;
+    }
+}
